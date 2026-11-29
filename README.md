@@ -14,13 +14,13 @@ x install gifsicle
 
 ## Code insight
 
-Total: **18,617** lines of code across **40** files in the top 5 languages.
+Total: **18,626** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 16,795 | 2,346 | 2,749 | 26 |
+| C | 16,803 | 2,359 | 2,750 | 26 |
 | Python | 919 | 37 | 108 | 2 |
-| CHeader | 686 | 228 | 221 | 6 |
+| CHeader | 687 | 228 | 221 | 6 |
 | Sh | 122 | 63 | 20 | 4 |
 | Automake | 76 | 2 | 19 | 2 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,363 · **Forks**: 255 · **Open issues**: 181 · **Contributors**: 15
+- **Stars**: 4,364 · **Forks**: 256 · **Open issues**: 181 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 2 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 965
+- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 2 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 969
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 4 |
-| last60d | 2026-09-29 | 0 | 0 | 1 | 1 | 2 | 66 |
-| 90d | 2026-08-30 | 0 | 0 | 1 | 1 | 2 | 66 |
-| last180d | 2026-06-01 | 0 | 0 | 1 | 2 | 3 | 66 |
-| 360d | 2025-12-03 | 0 | 1 | 1 | 4 | 3 | 68 |
-| last720d | 2024-12-08 | 0 | 1 | 1 | 5 | 8 | 81 |
+| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 1 | 1 | 2 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 1 | 1 | 2 | 0 |
+| last180d | 2026-06-02 | 0 | 0 | 1 | 2 | 3 | 0 |
+| 360d | 2025-12-04 | 0 | 1 | 1 | 4 | 3 | 0 |
+| last720d | 2024-12-09 | 0 | 1 | 1 | 5 | 8 | 85 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gifsicle lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:53:15Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:22:28Z._
