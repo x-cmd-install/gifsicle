@@ -1,3 +1,12 @@
+- repo: chromebrew
+  srcname: gifsicle
+  visiblename: gifsicle
+  version: "1.99"
+  origversion: null
+  status: newest
+  summary: Gifsicle is a command-line tool for creating, editing, and getting information about GIF images and animations.
+  licenses:
+    - GPL-2 and MIT
 - repo: alpine_3_20
   subrepo: community
   srcname: gifsicle
@@ -102,6 +111,13 @@
     - cielesti@protonmail.com
   licenses:
     - GPL-2.0-only
+- repo: chocolatey
+  binname: gifsicle
+  visiblename: gifsicle (Install)
+  version: 1.97.0
+  origversion: null
+  status: outdated
+  summary: '...'
 - repo: alpine_3_24
   subrepo: community
   srcname: gifsicle
@@ -159,9 +175,9 @@
   srcname: gifsicle
   binname: gifsicle
   visiblename: gifsicle
-  version: "1.98"
-  origversion: 1.98-r0
-  status: outdated
+  version: "1.99"
+  origversion: 1.99-r0
+  status: newest
   summary: Command-line tool for making, editing and getting information about GIF animations
   maintainers:
     - david@newh.am
@@ -172,9 +188,9 @@
   srcname: gifsicle
   binname: gifsicle-doc
   visiblename: gifsicle-doc
-  version: "1.98"
-  origversion: 1.98-r0
-  status: outdated
+  version: "1.99"
+  origversion: 1.99-r0
+  status: newest
   summary: Command-line tool for making, editing and getting information about GIF animations (documentation)
   maintainers:
     - david@newh.am
@@ -229,9 +245,9 @@
   srcname: gifsicle
   binname: gifsicle
   visiblename: gifsicle
-  version: "1.98"
-  origversion: 1.98-1
-  status: outdated
+  version: "1.99"
+  origversion: 1.99-1
+  status: newest
   summary: Command-line tool for creating, editing, and getting information about GIF images and animations
   licenses:
     - GPL-2.0-only
@@ -247,22 +263,6 @@
     - dbermond@aur
   licenses:
     - GPL2
-- repo: chocolatey
-  binname: gifsicle
-  visiblename: gifsicle (Install)
-  version: 1.97.0
-  origversion: null
-  status: outdated
-  summary: '...'
-- repo: chromebrew
-  srcname: gifsicle
-  visiblename: gifsicle
-  version: "1.99"
-  origversion: null
-  status: newest
-  summary: Gifsicle is a command-line tool for creating, editing, and getting information about GIF images and animations.
-  licenses:
-    - GPL-2 and MIT
 - repo: debian_13
   subrepo: trixie/main
   srcname: gifsicle
@@ -430,15 +430,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: pclinuxos
-  srcname: gifsicle
-  visiblename: gifsicle
-  version: "1.96"
-  origversion: 1.96-1pclos2025
-  status: outdated
-  summary: Powerful program for manipulating GIF images and animations
-  categories:
-    - Graphics
 - repo: fedora_43
   subrepo: release
   srcname: gifsicle
@@ -454,6 +445,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: pkgsrc_2026_3
+  srcname: graphics/gifsicle
+  binname: gifsicle
+  visiblename: graphics/gifsicle
+  version: "1.96"
+  origversion: null
+  status: outdated
+  summary: Create, edit, and inspect GIFs from shell
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - graphics
 - repo: fedora_44
   subrepo: release
   srcname: gifsicle
@@ -659,6 +662,18 @@
     - GPL-2
   categories:
     - graphics
+- repo: pkgsrc_current
+  srcname: graphics/gifsicle
+  binname: gifsicle
+  visiblename: graphics/gifsicle
+  version: "1.96"
+  origversion: null
+  status: outdated
+  summary: Create, edit, and inspect GIFs from shell
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - graphics
 - repo: mageia_10
   subrepo: core/release
   srcname: gifsicle
@@ -703,9 +718,9 @@
   srcname: gifsicle
   binname: gifsicle
   visiblename: gifsicle
-  version: "1.98"
-  origversion: 1.98-1
-  status: outdated
+  version: "1.99"
+  origversion: 1.99-1
+  status: newest
   summary: Command-line tool for creating, editing, and getting information about GIF images and animations
   licenses:
     - GPL-2.0-only
@@ -714,9 +729,9 @@
   srcname: gifsicle
   binname: gifsicle
   visiblename: gifsicle
-  version: "1.98"
-  origversion: 1.98-1
-  status: outdated
+  version: "1.99"
+  origversion: 1.99-1
+  status: newest
   summary: Command-line tool for creating, editing, and getting information about GIF images and animations
   licenses:
     - GPL-2.0-only
@@ -764,18 +779,6 @@
     - zimbatm@zimbatm.com
   licenses:
     - GPL-2.0-only
-- repo: pkgsrc_2026_3
-  srcname: graphics/gifsicle
-  binname: gifsicle
-  visiblename: graphics/gifsicle
-  version: "1.96"
-  origversion: null
-  status: outdated
-  summary: Create, edit, and inspect GIFs from shell
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - graphics
 - repo: nix_stable_26_05
   srcname: gifsicle
   visiblename: gifsicle
@@ -902,19 +905,16 @@
     - tar@debian.org
   categories:
     - graphics
-- repo: pkgsrc_2026_2
-  srcname: graphics/gifsicle
-  binname: gifsicle
-  visiblename: graphics/gifsicle
+- repo: pclinuxos
+  srcname: gifsicle
+  visiblename: gifsicle
   version: "1.96"
-  origversion: null
+  origversion: 1.96-1pclos2025
   status: outdated
-  summary: Create, edit, and inspect GIFs from shell
-  maintainers:
-    - pkgsrc-users@netbsd.org
+  summary: Powerful program for manipulating GIF images and animations
   categories:
-    - graphics
-- repo: pkgsrc_current
+    - Graphics
+- repo: pkgsrc_2026_2
   srcname: graphics/gifsicle
   binname: gifsicle
   visiblename: graphics/gifsicle
@@ -1141,6 +1141,48 @@
   summary: command line application for creating, editing, and displaying information about GIF images
   licenses:
     - GNU General Public License, version 2.0
+- repo: pardus_21
+  subrepo: main
+  srcname: gifsicle
+  binnames:
+    - gifsicle
+  visiblename: gifsicle
+  version: "1.92"
+  origversion: 1.92-2
+  status: outdated
+  maintainers:
+    - hpfn@debian.org
+  categories:
+    - graphics
+  vulnerable: true
+- repo: aix_osp
+  srcname: gifsicle
+  visiblename: gifsicle
+  version: "1.92"
+  origversion: 1.92-1
+  status: outdated
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: gifsicle
+  binnames:
+    - gifsicle
+  visiblename: gifsicle
+  version: "1.92"
+  origversion: 1.92-2
+  status: outdated
+  maintainers:
+    - hpfn@debian.org
+  categories:
+    - graphics
+  vulnerable: true
+- repo: aix_osp
+  srcname: gifsicle
+  visiblename: gifsicle
+  version: "1.63"
+  origversion: 1.63-1
+  status: legacy
+  vulnerable: true
 - repo: aix_osp
   srcname: gifsicle
   visiblename: gifsicle
@@ -1203,34 +1245,6 @@
   version: "1.91"
   origversion: 1.91-1
   status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: gifsicle
-  visiblename: gifsicle
-  version: "1.92"
-  origversion: 1.92-1
-  status: outdated
-  vulnerable: true
-- repo: aix_osp
-  srcname: gifsicle
-  visiblename: gifsicle
-  version: "1.63"
-  origversion: 1.63-1
-  status: legacy
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: gifsicle
-  binnames:
-    - gifsicle
-  visiblename: gifsicle
-  version: "1.88"
-  origversion: 1.88-1
-  status: outdated
-  maintainers:
-    - hpfn@ig.com.br
-  categories:
-    - universe/graphics
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -1341,20 +1355,6 @@
     - GPLv2+
   categories:
     - Unspecified
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: gifsicle
-  binnames:
-    - gifsicle
-  visiblename: gifsicle
-  version: "1.91"
-  origversion: 1.91-2
-  status: outdated
-  maintainers:
-    - hpfn@debian.org
-  categories:
-    - universe/graphics
   vulnerable: true
 - repo: gobolinux
   srcname: Gifsicle
@@ -1467,34 +1467,6 @@
   categories:
     - Productivity/Graphics/Other
   vulnerable: true
-- repo: pardus_21
-  subrepo: main
-  srcname: gifsicle
-  binnames:
-    - gifsicle
-  visiblename: gifsicle
-  version: "1.92"
-  origversion: 1.92-2
-  status: outdated
-  maintainers:
-    - hpfn@debian.org
-  categories:
-    - graphics
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: gifsicle
-  binnames:
-    - gifsicle
-  visiblename: gifsicle
-  version: "1.92"
-  origversion: 1.92-2
-  status: outdated
-  maintainers:
-    - hpfn@debian.org
-  categories:
-    - graphics
-  vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
   srcname: gifsicle
@@ -1550,6 +1522,34 @@
   status: outdated
   maintainers:
     - francois@debian.org
+  categories:
+    - universe/graphics
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: gifsicle
+  binnames:
+    - gifsicle
+  visiblename: gifsicle
+  version: "1.88"
+  origversion: 1.88-1
+  status: outdated
+  maintainers:
+    - hpfn@ig.com.br
+  categories:
+    - universe/graphics
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: gifsicle
+  binnames:
+    - gifsicle
+  visiblename: gifsicle
+  version: "1.91"
+  origversion: 1.91-2
+  status: outdated
+  maintainers:
+    - hpfn@debian.org
   categories:
     - universe/graphics
   vulnerable: true
