@@ -14,15 +14,15 @@ x install gifsicle
 
 ## Code insight
 
-Total: **18,870** lines of code across **40** files in the top 5 languages.
+Total: **18,893** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 17,033 | 2,418 | 2,767 | 26 |
+| C | 17,055 | 2,436 | 2,763 | 26 |
 | Python | 919 | 37 | 108 | 2 |
 | CHeader | 697 | 231 | 222 | 6 |
 | Sh | 122 | 63 | 20 | 4 |
-| Automake | 80 | 2 | 19 | 2 |
+| Automake | 81 | 2 | 19 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 989
+- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 0 | 28 |
-| last60d | 2026-10-18 | 0 | 0 | 1 | 0 | 0 | 28 |
-| 90d | 2026-09-18 | 0 | 0 | 1 | 1 | 2 | 90 |
-| last180d | 2026-06-20 | 0 | 0 | 1 | 2 | 3 | 90 |
-| 360d | 2025-12-22 | 0 | 1 | 1 | 4 | 3 | 92 |
-| last720d | 2024-12-27 | 0 | 1 | 1 | 4 | 8 | 105 |
+| 30d | 2026-11-18 | 0 | 0 | 1 | 0 | 0 | 34 |
+| last60d | 2026-10-19 | 0 | 0 | 1 | 0 | 0 | 34 |
+| 90d | 2026-09-19 | 0 | 0 | 1 | 1 | 2 | 96 |
+| last180d | 2026-06-21 | 0 | 0 | 1 | 2 | 3 | 96 |
+| 360d | 2025-12-23 | 0 | 1 | 1 | 4 | 3 | 98 |
+| last720d | 2024-12-28 | 0 | 1 | 1 | 4 | 8 | 111 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gifsicle lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:53:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:10:21Z._
