@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,384 · **Forks**: 256 · **Open issues**: 181 · **Contributors**: 15
+- **Stars**: 4,386 · **Forks**: 256 · **Open issues**: 181 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -52,31 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 34 |
-| last60d | 2026-10-20 | 0 | 0 | 1 | 0 | 0 | 34 |
-| 90d | 2026-09-20 | 0 | 0 | 1 | 1 | 2 | 96 |
-| last180d | 2026-06-22 | 0 | 0 | 1 | 2 | 3 | 96 |
-| 360d | 2025-12-24 | 0 | 1 | 1 | 4 | 3 | 98 |
-| last720d | 2024-12-29 | 0 | 1 | 1 | 4 | 8 | 111 |
-
-## Distribution status
-
-Reported by **132** distros on [repology.org](https://repology.org/project/gifsicle). **25** are ✅ on the latest upstream release, **84** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.100` | ✅ latest |
-| Debian 14 | `1.100` | ✅ latest |
-| Debian 13 | `1.96` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.96` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.94` | ⚠️ outdated |
-| Arch | `1.100` | ✅ latest |
-| Homebrew | `1.100` | ✅ latest |
-| Fedora rawhide | `1.100` | ✅ latest |
-| Nix unstable | `1.98` | ⚠️ outdated |
-| Void | `1.96` | ⚠️ outdated |
-| Alpine edge | `1.100` | ✅ latest |
-| openSUSE Tumbleweed | `1.99` | ⚠️ outdated |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 30 |
+| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 0 | 34 |
+| 90d | 2026-09-21 | 0 | 0 | 1 | 1 | 2 | 96 |
+| last180d | 2026-06-23 | 0 | 0 | 1 | 2 | 3 | 96 |
+| 360d | 2025-12-25 | 0 | 1 | 1 | 4 | 3 | 98 |
+| last720d | 2024-12-30 | 0 | 1 | 1 | 4 | 8 | 111 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for gifsicle lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:07:29Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:12Z._
