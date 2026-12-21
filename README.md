@@ -14,11 +14,11 @@ x install gifsicle
 
 ## Code insight
 
-Total: **18,893** lines of code across **40** files in the top 5 languages.
+Total: **18,894** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 17,055 | 2,436 | 2,763 | 26 |
+| C | 17,056 | 2,437 | 2,763 | 26 |
 | Python | 919 | 37 | 108 | 2 |
 | CHeader | 697 | 231 | 222 | 6 |
 | Sh | 122 | 63 | 20 | 4 |
@@ -46,18 +46,37 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 995
+- **Releases**: 0 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 157 · **Open issues**: 24 · **Commits**: 996
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 30 |
-| last60d | 2026-10-21 | 0 | 0 | 1 | 0 | 0 | 34 |
-| 90d | 2026-09-21 | 0 | 0 | 1 | 1 | 2 | 96 |
-| last180d | 2026-06-23 | 0 | 0 | 1 | 2 | 3 | 96 |
-| 360d | 2025-12-25 | 0 | 1 | 1 | 4 | 3 | 98 |
-| last720d | 2024-12-30 | 0 | 1 | 1 | 4 | 8 | 111 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 0 | 35 |
+| 90d | 2026-09-22 | 0 | 0 | 1 | 1 | 2 | 97 |
+| last180d | 2026-06-24 | 0 | 0 | 1 | 2 | 3 | 97 |
+| 360d | 2025-12-26 | 0 | 1 | 1 | 3 | 3 | 99 |
+| last720d | 2024-12-31 | 0 | 1 | 1 | 4 | 8 | 112 |
+
+## Distribution status
+
+Reported by **132** distros on [repology.org](https://repology.org/project/gifsicle). **28** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.100` | ✅ latest |
+| Debian 14 | `1.100` | ✅ latest |
+| Debian 13 | `1.96` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.96` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.94` | ⚠️ outdated |
+| Arch | `1.100` | ✅ latest |
+| Homebrew | `1.100` | ✅ latest |
+| Fedora rawhide | `1.100` | ✅ latest |
+| Nix unstable | `1.98` | ⚠️ outdated |
+| Void | `1.96` | ⚠️ outdated |
+| Alpine edge | `1.100` | ✅ latest |
+| openSUSE Tumbleweed | `1.99` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for gifsicle lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:12Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:09:21Z._
