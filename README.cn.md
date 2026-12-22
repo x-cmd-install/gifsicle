@@ -42,7 +42,7 @@ x install gifsicle
 
 ## 流行度
 
-- **Star**: 4,386 · **Fork**: 256 · **开放 issue**: 181 · **贡献者**: 15
+- **Star**: 4,387 · **Fork**: 256 · **开放 issue**: 181 · **贡献者**: 15
 
 ## 累计统计
 
@@ -52,31 +52,12 @@ x install gifsicle
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 0 | 35 |
-| 90d | 2026-09-22 | 0 | 0 | 1 | 1 | 2 | 97 |
-| last180d | 2026-06-24 | 0 | 0 | 1 | 2 | 3 | 97 |
-| 360d | 2025-12-26 | 0 | 1 | 1 | 3 | 3 | 99 |
-| last720d | 2024-12-31 | 0 | 1 | 1 | 4 | 8 | 112 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gifsicle) 上共有 **132** 个发行版报告此项目。**28** 个 ✅ 已是最新上游版本，**81** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.100` | ✅ latest |
-| Debian 14 | `1.100` | ✅ latest |
-| Debian 13 | `1.96` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.96` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.94` | ⚠️ outdated |
-| Arch | `1.100` | ✅ latest |
-| Homebrew | `1.100` | ✅ latest |
-| Fedora rawhide | `1.100` | ✅ latest |
-| Nix unstable | `1.98` | ⚠️ outdated |
-| Void | `1.96` | ⚠️ outdated |
-| Alpine edge | `1.100` | ✅ latest |
-| openSUSE Tumbleweed | `1.99` | ⚠️ outdated |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-23 | 0 | 0 | 1 | 0 | 0 | 35 |
+| 90d | 2026-09-23 | 0 | 0 | 1 | 1 | 2 | 97 |
+| last180d | 2026-06-25 | 0 | 0 | 1 | 2 | 3 | 97 |
+| 360d | 2025-12-27 | 0 | 1 | 1 | 3 | 3 | 99 |
+| last720d | 2025-01-01 | 0 | 1 | 1 | 4 | 8 | 112 |
 
 ## 改进这些数据
 
@@ -87,4 +68,4 @@ gifsicle 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T06:09:22Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T07:48:28Z._
