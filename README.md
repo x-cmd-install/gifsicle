@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,388 · **Forks**: 256 · **Open issues**: 181 · **Contributors**: 15
+- **Stars**: 4,389 · **Forks**: 256 · **Open issues**: 181 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 25 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 37 |
-| 90d | 2026-09-30 | 0 | 0 | 1 | 1 | 2 | 99 |
-| last180d | 2026-07-02 | 0 | 0 | 1 | 2 | 3 | 99 |
-| 360d | 2026-01-03 | 0 | 1 | 1 | 3 | 3 | 101 |
-| last720d | 2025-01-08 | 0 | 1 | 1 | 4 | 8 | 114 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 25 |
+| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 37 |
+| 90d | 2026-10-01 | 0 | 0 | 1 | 1 | 2 | 99 |
+| last180d | 2026-07-03 | 0 | 0 | 1 | 2 | 3 | 99 |
+| 360d | 2026-01-04 | 0 | 1 | 1 | 3 | 3 | 101 |
+| last720d | 2025-01-09 | 0 | 1 | 1 | 4 | 8 | 114 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for gifsicle lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:49:02Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:03:54Z._
