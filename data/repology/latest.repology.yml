@@ -1,3 +1,18 @@
+- repo: chocolatey
+  binname: gifsicle
+  visiblename: gifsicle (Install)
+  version: 1.97.0
+  origversion: null
+  status: outdated
+  summary: '...'
+- repo: gnuguix
+  srcname: gifsicle
+  binname: gifsicle
+  visiblename: gifsicle
+  version: "1.95"
+  origversion: null
+  status: outdated
+  summary: Edit GIF images and animations
 - repo: alpine_3_20
   subrepo: community
   srcname: gifsicle
@@ -87,6 +102,17 @@
   summary: Command-line tool for making, editing and getting information about GIF animations
   maintainers:
     - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-only
+- repo: arch
+  subrepo: extra
+  srcname: gifsicle
+  binname: gifsicle
+  visiblename: gifsicle
+  version: "1.100"
+  origversion: 1.100-1
+  status: newest
+  summary: Command-line tool for creating, editing, and getting information about GIF images and animations
   licenses:
     - GPL-2.0-only
 - repo: alpine_3_23
@@ -224,17 +250,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: arch
-  subrepo: extra
-  srcname: gifsicle
-  binname: gifsicle
-  visiblename: gifsicle
-  version: "1.100"
-  origversion: 1.100-1
-  status: newest
-  summary: Command-line tool for creating, editing, and getting information about GIF images and animations
-  licenses:
-    - GPL-2.0-only
 - repo: aur
   srcname: gifsicle-git
   binname: gifsicle-git
@@ -247,13 +262,6 @@
     - dbermond@aur
   licenses:
     - GPL2
-- repo: chocolatey
-  binname: gifsicle
-  visiblename: gifsicle (Install)
-  version: 1.97.0
-  origversion: null
-  status: outdated
-  summary: '...'
 - repo: chromebrew
   srcname: gifsicle
   visiblename: gifsicle
@@ -528,6 +536,17 @@
     - MIT
   categories:
     - media-gfx
+- repo: nix_stable_25_05
+  srcname: gifsicle
+  visiblename: gifsicle
+  version: "1.96"
+  origversion: null
+  status: outdated
+  summary: Command-line tool for creating, editing, and getting information about GIF images and animations
+  maintainers:
+    - zimbatm@zimbatm.com
+  licenses:
+    - GPL-2.0-only
 - repo: gentoo
   srcname: media-gfx/gifsicle
   visiblename: media-gfx/gifsicle
@@ -542,14 +561,6 @@
     - MIT
   categories:
     - media-gfx
-- repo: gnuguix
-  srcname: gifsicle
-  binname: gifsicle
-  visiblename: gifsicle
-  version: "1.95"
-  origversion: null
-  status: outdated
-  summary: Edit GIF images and animations
 - repo: haikuports_master
   srcname: media-gfx/gifsicle
   visiblename: media-gfx/gifsicle
@@ -733,17 +744,6 @@
     - zimbatm@zimbatm.com
   licenses:
     - GPL-2.0-only
-- repo: nix_stable_25_05
-  srcname: gifsicle
-  visiblename: gifsicle
-  version: "1.96"
-  origversion: null
-  status: outdated
-  summary: Command-line tool for creating, editing, and getting information about GIF images and animations
-  maintainers:
-    - zimbatm@zimbatm.com
-  licenses:
-    - GPL-2.0-only
 - repo: nix_stable_25_11
   srcname: gifsicle
   visiblename: gifsicle
@@ -780,9 +780,9 @@
 - repo: nix_unstable
   srcname: gifsicle
   visiblename: gifsicle
-  version: "1.98"
+  version: "1.100"
   origversion: null
-  status: outdated
+  status: newest
   summary: Command-line tool for creating, editing, and getting information about GIF images and animations
   maintainers:
     - zimbatm@zimbatm.com
@@ -832,9 +832,9 @@
     - gifsicle-debuginfo
     - gifsicle-debugsource
   visiblename: gifsicle
-  version: "1.99"
-  origversion: 1.99-1.1
-  status: outdated
+  version: "1.100"
+  origversion: 1.100-1.1
+  status: newest
   summary: Creating and editing GIF images and animations
   licenses:
     - GPL-2.0-only
@@ -856,7 +856,7 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: gifsicle
   binnames:
     - gifsicle
@@ -869,7 +869,7 @@
   categories:
     - graphics
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: gifsicle
   binnames:
     - gifsicle
@@ -884,9 +884,9 @@
 - repo: pclinuxos
   srcname: gifsicle
   visiblename: gifsicle
-  version: "1.96"
-  origversion: 1.96-1pclos2025
-  status: outdated
+  version: "1.100"
+  origversion: 1.100-1pclos2027
+  status: newest
   summary: Powerful program for manipulating GIF images and animations
   categories:
     - Graphics
@@ -971,6 +971,19 @@
     - tar@debian.org
   categories:
     - graphics
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: gifsicle
+  binnames:
+    - gifsicle
+  visiblename: gifsicle
+  version: "1.95"
+  origversion: 1.95-2
+  status: outdated
+  maintainers:
+    - tar@debian.org
+  categories:
+    - universe/graphics
 - repo: scoop
   subrepo: main
   binname: gifsicle
@@ -988,6 +1001,20 @@
   status: newest
   maintainers:
     - urchlay@slackware.uk
+  categories:
+    - graphics
+- repo: slitaz_x86_64
+  srcname: gifsicle
+  binname: gifsicle
+  visiblename: gifsicle
+  version: "1.99"
+  origversion: null
+  status: outdated
+  summary: A command-line tool for creating, editing, and getting information about GIF.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL2
   categories:
     - graphics
 - repo: solus
@@ -1041,19 +1068,6 @@
   summary: Tool for creating, editing, and getting information about GIF images and animations
   maintainers:
     - termux@github
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: gifsicle
-  binnames:
-    - gifsicle
-  visiblename: gifsicle
-  version: "1.95"
-  origversion: 1.95-2
-  status: outdated
-  maintainers:
-    - tar@debian.org
-  categories:
-    - universe/graphics
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: gifsicle
@@ -1106,6 +1120,18 @@
     - tar@debian.org
   categories:
     - universe/graphics
+- repo: vaur
+  srcname: gifsicle-git
+  binname: gifsicle-git
+  visiblename: gifsicle-git
+  version: 1.93.r0.g416518e
+  origversion: 1.93.r0.g416518e-1
+  status: rolling
+  summary: Command-line tool for creating, editing, and getting information about GIF images and animations (git version)
+  maintainers:
+    - dbermond@aur
+  licenses:
+    - GPL2
 - repo: void_x86_64
   subrepo: x86_64
   srcname: gifsicle
@@ -1132,15 +1158,6 @@
     - cinerea0@protonmail.com
   licenses:
     - GPL-2.0-or-later
-- repo: wikidata
-  srcname: Q109684117
-  visiblename: Gifsicle
-  version: "1.99"
-  origversion: null
-  status: outdated
-  summary: command line application for creating, editing, and displaying information about GIF images
-  licenses:
-    - GNU General Public License, version 2.0
 - repo: aix_osp
   srcname: gifsicle
   visiblename: gifsicle
@@ -1482,21 +1499,6 @@
     - graphics
   vulnerable: true
 - repo: slitaz_i486
-  srcname: gifsicle
-  binname: gifsicle
-  visiblename: gifsicle
-  version: "1.93"
-  origversion: null
-  status: outdated
-  summary: A command-line tool for creating, editing, and getting information about GIF.
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - GPL2
-  categories:
-    - graphics
-  vulnerable: true
-- repo: slitaz_x86_64
   srcname: gifsicle
   binname: gifsicle
   visiblename: gifsicle
