@@ -2,15 +2,15 @@ about:
   description: "Create, manipulate, and optimize GIF images and animations"
   license: GPL-2.0
   homepage: http://www.lcdf.org/gifsicle/
-  head: 7da0d06
+  head: 253a2a6
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:30:55Z
+  collectedAt: 2027-01-02T06:57:46Z
 timeline:
   created: 2013-05-17
-  lastCommit: 2026-12-30
+  lastCommit: 2027-01-01
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
@@ -23,7 +23,7 @@ popularity:
   pullRequest: 42
   issue: 181
 language:
-  C: 761563
+  C: 762401
   Perl: 55457
   Python: 45072
   Roff: 42835
@@ -31,71 +31,71 @@ language:
   Shell: 8336
   Makefile: 3023
   Dockerfile: 871
-totalBytes: 927316
+totalBytes: 928154
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 26
+    commit: 27
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 38
+    commit: 39
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 1
     closedIssue: 1
     openIssue: 2
-    commit: 100
+    commit: 101
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 1
     closedIssue: 2
     openIssue: 3
-    commit: 100
+    commit: 101
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 1
     openPR: 1
     closedIssue: 3
     openIssue: 3
-    commit: 102
+    commit: 103
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 1
     openPR: 1
     closedIssue: 4
     openIssue: 8
-    commit: 115
+    commit: 116
 total:
   release: 0
   mergedPR: 20
   openPR: 1
   closedIssue: 157
   openIssue: 24
-  commit: 999
+  commit: 1000
 ---
 path: /home/runner/.x-repo/github.com/kohler/gifsicle
-collectedAt: 2027-01-01T07:30:57Z
+collectedAt: 2027-01-02T06:57:48Z
 loc:
   C:
-    code: 17113
-    comments: 2449
-    blanks: 2767
+    code: 17122
+    comments: 2455
+    blanks: 2769
     files: 26
   Python:
     code: 919
@@ -103,8 +103,8 @@ loc:
     blanks: 108
     files: 2
   CHeader:
-    code: 696
-    comments: 232
+    code: 697
+    comments: 234
     blanks: 222
     files: 6
   Sh:
@@ -129,13 +129,13 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1020
+    comments: 1021
     blanks: 625
     files: 3
 total:
-  code: 18950
-  comments: 3818
-  blanks: 3762
+  code: 18960
+  comments: 3827
+  blanks: 3764
   files: 45
 ---
 date: "2026-11-02"
